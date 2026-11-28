@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Joyeux Noël &amp; Happy New Year</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500;1,9..144,700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <canvas id="fw" aria-hidden="true"></canvas>
+
+  <section class="text" id="t-noel" aria-hidden="false">
+    <p class="eyebrow fade" id="ey-noel" style="--d:0.2s">25 décembre</p>
+    <h1 class="title" id="h-noel">Joyeux Noël</h1>
+    <p class="lead fade" id="lead-noel" style="--d:1.6s">Paix, joie et douceur à vous et à tous ceux que vous aimez.</p>
+  </section>
+
+  <section class="text" id="t-ny" aria-hidden="true">
+    <p class="eyebrow fade" id="ey-ny" style="--d:0.2s">Minuit, 1<sup>er</sup> janvier</p>
+    <h2 class="title ny" id="h-ny">Happy New Year</h2>
+    <p class="year" id="year">2027</p>
+    <p class="lead fade" style="--d:2.3s" id="lead-ny">Bonne année ! Santé, bonheur et belles surprises.</p>
+  </section>
+
+  <div class="count" id="count" aria-hidden="true">
+    <span class="num" id="num">3</span>
+    <span class="lbl" id="lbl">Minuit approche</span>
+  </div>
+
+  <div class="lang" role="group" aria-label="Langue">
+    <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+    <button type="button" data-lang="mg" aria-pressed="false">MG</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+
+  <div class="dock">
+    <div class="bar" role="group" aria-label="Choisir la scène">
+      <button type="button" id="b-noel" aria-pressed="false">Noël</button>
+      <button type="button" id="b-ny" aria-pressed="false">Nouvel An</button>
+      <button type="button" id="b-auto" aria-pressed="true">Enchaîner</button>
+    </div>
+    <div class="meta">
+      <p class="days" id="days"></p>
+      <button type="button" class="snd" id="snd" aria-pressed="false">Activer le son</button>
+    </div>
+  </div>
+
+  <div class="veil" aria-hidden="true"></div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
